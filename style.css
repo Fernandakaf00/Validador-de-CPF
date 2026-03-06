@@ -1,0 +1,46 @@
+body{
+
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url(flag-brazil.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+.valid{
+
+background-color: rgb(3, 3, 97);
+width: 300px;
+margin: auto;
+margin-top: 100px;
+padding: 20px;
+border: 1px solid rgb(20, 1, 106);
+backdrop-filter: blur(10px);
+color:#faf8f8;
+border-radius: 20px;
+
+}
+
+input{
+
+width: 200px;
+padding: 5px;
+
+}
+
+button{
+
+padding: 8px;
+margin-top: 10px;
+
+}
